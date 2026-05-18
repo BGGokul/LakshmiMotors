@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lakshmi Motors | Two Wheeler Workshop</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/favicon.png" />
+    <meta
+      name="description"
+      content="Lakshmi Motors is a trusted two wheeler workshop for bike service, scooter repairs, engine tune-ups, oil changes, and doorstep-friendly support."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              workshopBlue: "#0f5f8f",
+              workshopOrange: "#d97825",
+              workshopTeal: "#168a87",
+              workshopGold: "#f4b23c",
+              ink: "#18202a",
+            },
+            boxShadow: {
+              soft: "0 18px 50px rgba(24, 32, 42, 0.12)",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-[#f7fbff] text-ink antialiased">
+    <header class="sticky top-0 z-50 border-b border-orange-100 bg-white/95 backdrop-blur">
+      <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+        <a href="#home" class="flex items-center gap-3" aria-label="Lakshmi Motors home">
+          <img
+            src="assets/lakshmi-motors-logo.jpg"
+            alt="Lakshmi Motors logo"
+            class="h-12 w-40 rounded-sm object-cover object-center sm:h-14 sm:w-48"
+          />
+        </a>
+        <div class="hidden items-center gap-8 text-sm font-semibold text-slate-700 md:flex">
+          <a class="transition hover:text-workshopOrange" href="#about">About</a>
+          <a class="transition hover:text-workshopOrange" href="#services">Services</a>
+          <a class="transition hover:text-workshopOrange" href="#reviews">Reviews</a>
+          <a class="transition hover:text-workshopOrange" href="#contact">Contact</a>
+        </div>
+        <a
+          href="#book"
+          class="rounded-md bg-workshopOrange px-4 py-2 text-sm font-bold text-white shadow-sm transition hover:bg-orange-700"
+        >
+          Book Service
+        </a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="relative overflow-hidden bg-sky-50">
+        <div class="absolute inset-x-0 top-0 h-44 bg-blue-100/60"></div>
+        <div class="relative mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:px-8 lg:py-24">
+          <div>
+            <p class="mb-4 inline-flex rounded-md bg-orange-100 px-3 py-1 text-sm font-bold text-orange-800 ring-1 ring-orange-200">
+              Two Wheeler Workshop
+            </p>
+            <h1 class="max-w-3xl text-4xl font-black leading-tight text-slate-950 sm:text-5xl lg:text-6xl">
+              Lakshmi Motors keeps your bike ready for every ride.
+            </h1>
+            <p class="mt-5 max-w-2xl text-lg leading-8 text-slate-600">
+              Reliable service for motorcycles and scooters, from quick oil changes to detailed repairs,
+              handled by experienced mechanics with transparent pricing.
+            </p>
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a
+                href="#book"
+                class="rounded-md bg-workshopBlue px-6 py-3 text-center text-base font-bold text-white shadow-soft transition hover:bg-blue-800"
+              >
+                Schedule a Service
+              </a>
+              <a
+                href="tel:+919876543210"
+                class="rounded-md border border-orange-200 bg-white px-6 py-3 text-center text-base font-bold text-slate-900 transition hover:border-workshopOrange hover:text-workshopOrange"
+              >
+                Call Workshop
+              </a>
+            </div>
+            <div class="mt-10 grid grid-cols-3 gap-3 text-center sm:max-w-xl">
+              <div class="rounded-md border border-blue-100 bg-blue-50 p-4">
+                <p class="text-2xl font-black text-workshopBlue">12+</p>
+                <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Years</p>
+              </div>
+              <div class="rounded-md border border-teal-100 bg-teal-50 p-4">
+                <p class="text-2xl font-black text-workshopTeal">8k+</p>
+                <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Services</p>
+              </div>
+              <div class="rounded-md border border-orange-100 bg-orange-50 p-4">
+                <p class="text-2xl font-black text-workshopOrange">4.8</p>
+                <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Rating</p>
+              </div>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="rounded-lg border border-orange-100 bg-white p-5 shadow-soft">
+              <div class="aspect-[1223/370] overflow-hidden rounded-md bg-white">
+                <img
+                  src="assets/lakshmi-motors-logo.jpg"
+                  alt="Lakshmi Motors two wheeler workshop branding"
+                  class="h-full w-full object-cover object-center"
+                />
+              </div>
+              <div class="mt-5 grid grid-cols-2 gap-3">
+                <div class="rounded-md border border-blue-100 bg-blue-50 p-4">
+                  <p class="text-sm font-bold text-workshopBlue">Engine tune-up</p>
+                  <p class="mt-1 text-xs text-slate-600">Smooth pickup and mileage check</p>
+                </div>
+                <div class="rounded-md border border-orange-100 bg-orange-50 p-4">
+                  <p class="text-sm font-bold text-orange-800">Same-day service</p>
+                  <p class="mt-1 text-xs text-slate-600">For standard maintenance jobs</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="bg-white py-16 sm:py-20">
+        <div class="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:px-8">
+          <div>
+            <p class="text-sm font-black uppercase tracking-wide text-workshopOrange">About Us</p>
+            <h2 class="mt-3 text-3xl font-black text-slate-950 sm:text-4xl">
+              Honest diagnostics, careful repairs, and service you can understand.
+            </h2>
+          </div>
+          <div class="space-y-5 text-base leading-8 text-slate-600">
+            <p>
+              Lakshmi Motors is built for riders who want dependable two wheeler care without confusion.
+              We inspect the issue, explain the work clearly, and service your motorcycle or scooter with
+              the right parts and practical maintenance advice.
+            </p>
+            <p>
+              From daily commuter bikes to family scooters, our workshop handles periodic service, brake
+              work, electrical checks, clutch repairs, tire replacement, battery support, and emergency fixes.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="bg-[#fffaf4] py-16 sm:py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <p class="text-sm font-black uppercase tracking-wide text-workshopOrange">Services</p>
+            <h2 class="mt-3 text-3xl font-black text-slate-950 sm:text-4xl">Workshop support for every ride.</h2>
+          </div>
+          <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <article class="rounded-lg border border-blue-100 bg-white p-6 shadow-sm">
+              <div class="mb-5 h-1 w-14 rounded-full bg-workshopBlue"></div>
+              <p class="text-xl font-black text-workshopBlue">General Service</p>
+              <p class="mt-3 text-sm leading-6 text-slate-600">Oil change, chain adjustment, filter cleaning, washing, and full inspection.</p>
+            </article>
+            <article class="rounded-lg border border-orange-100 bg-white p-6 shadow-sm">
+              <div class="mb-5 h-1 w-14 rounded-full bg-workshopOrange"></div>
+              <p class="text-xl font-black text-workshopOrange">Brake & Clutch</p>
+              <p class="mt-3 text-sm leading-6 text-slate-600">Brake shoe, pad, cable, lever, clutch plate, and performance checks.</p>
+            </article>
+            <article class="rounded-lg border border-teal-100 bg-white p-6 shadow-sm">
+              <div class="mb-5 h-1 w-14 rounded-full bg-workshopTeal"></div>
+              <p class="text-xl font-black text-workshopTeal">Engine Repair</p>
+              <p class="mt-3 text-sm leading-6 text-slate-600">Noise checks, pickup issues, tune-ups, leakage fixes, and overhaul guidance.</p>
+            </article>
+            <article class="rounded-lg border border-amber-100 bg-white p-6 shadow-sm">
+              <div class="mb-5 h-1 w-14 rounded-full bg-workshopGold"></div>
+              <p class="text-xl font-black text-workshopBlue">Electrical Work</p>
+              <p class="mt-3 text-sm leading-6 text-slate-600">Battery, self-start, horn, lights, indicators, wiring, and charging checks.</p>
+            </article>
+            <article class="rounded-lg border border-blue-100 bg-white p-6 shadow-sm">
+              <div class="mb-5 h-1 w-14 rounded-full bg-workshopBlue"></div>
+              <p class="text-xl font-black text-workshopBlue">Tyre & Wheel</p>
+              <p class="mt-3 text-sm leading-6 text-slate-600">Puncture, tyre replacement, wheel alignment guidance, and air pressure checks.</p>
+            </article>
+            <article class="rounded-lg border border-orange-100 bg-white p-6 shadow-sm">
+              <div class="mb-5 h-1 w-14 rounded-full bg-workshopOrange"></div>
+              <p class="text-xl font-black text-workshopOrange">Scooter Care</p>
+              <p class="mt-3 text-sm leading-6 text-slate-600">CVT belt checks, rollers, clutch cleaning, battery, brakes, and regular service.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="book" class="bg-workshopBlue py-16 text-white sm:py-20">
+        <div class="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:px-8">
+          <div>
+            <p class="text-sm font-black uppercase tracking-wide text-orange-300">Book Service</p>
+            <h2 class="mt-3 text-3xl font-black sm:text-4xl">Tell us what your two wheeler needs.</h2>
+            <p class="mt-5 max-w-xl text-base leading-8 text-slate-300">
+              Share your vehicle and service details. The workshop can use this section later with WhatsApp,
+              email, or a backend booking system.
+            </p>
+            <div class="mt-8 space-y-4 text-sm text-slate-300">
+              <p><span class="font-bold text-white">Open:</span> Monday to Saturday, 9:00 AM - 8:00 PM</p>
+              <p><span class="font-bold text-white">Emergency:</span> Quick checks available for urgent breakdowns</p>
+              <p><span class="font-bold text-white">Phone:</span> +91 98765 43210</p>
+            </div>
+          </div>
+          <form class="grid gap-4 rounded-lg border border-white/20 bg-white p-5 text-slate-900 shadow-soft sm:grid-cols-2 sm:p-6">
+            <label class="block">
+              <span class="text-sm font-bold">Full Name</span>
+              <input class="mt-2 w-full rounded-md border border-slate-300 px-4 py-3 outline-none focus:border-workshopBlue" type="text" placeholder="Your name" />
+            </label>
+            <label class="block">
+              <span class="text-sm font-bold">Mobile Number</span>
+              <input class="mt-2 w-full rounded-md border border-slate-300 px-4 py-3 outline-none focus:border-workshopBlue" type="tel" placeholder="+91 98765 43210" />
+            </label>
+            <label class="block">
+              <span class="text-sm font-bold">Vehicle Type</span>
+              <select class="mt-2 w-full rounded-md border border-slate-300 px-4 py-3 outline-none focus:border-workshopBlue">
+                <option>Motorcycle</option>
+                <option>Scooter</option>
+                <option>Moped</option>
+                <option>Electric Two Wheeler</option>
+              </select>
+            </label>
+            <label class="block">
+              <span class="text-sm font-bold">Service Needed</span>
+              <select class="mt-2 w-full rounded-md border border-slate-300 px-4 py-3 outline-none focus:border-workshopBlue">
+                <option>General Service</option>
+                <option>Engine Repair</option>
+                <option>Brake / Clutch Work</option>
+                <option>Electrical Issue</option>
+                <option>Tyre / Puncture</option>
+              </select>
+            </label>
+            <label class="block">
+              <span class="text-sm font-bold">Preferred Date</span>
+              <input class="mt-2 w-full rounded-md border border-slate-300 px-4 py-3 outline-none focus:border-workshopBlue" type="date" />
+            </label>
+            <label class="block">
+              <span class="text-sm font-bold">Preferred Time</span>
+              <input class="mt-2 w-full rounded-md border border-slate-300 px-4 py-3 outline-none focus:border-workshopBlue" type="time" />
+            </label>
+            <label class="block sm:col-span-2">
+              <span class="text-sm font-bold">Issue Details</span>
+              <textarea class="mt-2 min-h-28 w-full rounded-md border border-slate-300 px-4 py-3 outline-none focus:border-workshopBlue" placeholder="Example: engine noise, low pickup, brake sound"></textarea>
+            </label>
+            <button
+              type="button"
+              class="rounded-md bg-workshopOrange px-6 py-3 text-base font-black text-white transition hover:bg-orange-700 sm:col-span-2"
+            >
+              Submit Booking Request
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <section id="reviews" class="bg-sky-50 py-16 sm:py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+            <div>
+              <p class="text-sm font-black uppercase tracking-wide text-workshopOrange">Reviews</p>
+              <h2 class="mt-3 text-3xl font-black text-slate-950 sm:text-4xl">Review highlights and Google feedback.</h2>
+            </div>
+            <p class="max-w-md text-sm leading-6 text-slate-600">A designed review panel gives visitors a quick trust signal, while the live Google listing keeps the latest public feedback one click away.</p>
+          </div>
+          <div class="mt-10 grid gap-5 lg:grid-cols-[0.8fr_1.2fr]">
+            <article class="rounded-lg border border-orange-100 bg-white p-6 shadow-sm">
+              <div class="flex items-end gap-3">
+                <p class="text-5xl font-black leading-none text-workshopOrange">4.8</p>
+                <div class="pb-1">
+                  <p class="text-lg font-black text-slate-950">Google Rating</p>
+                  <p class="text-sm font-bold tracking-wide text-amber-500">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                </div>
+              </div>
+              <p class="mt-5 text-sm leading-7 text-slate-700">
+                Review the latest public customer feedback, photos, and shop details directly on the live Google listing.
+              </p>
+              <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
+                <a
+                  href="https://share.google/6225yZkQhNABIxLFE"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex justify-center rounded-md bg-workshopBlue px-4 py-3 text-sm font-bold text-white transition hover:bg-blue-800"
+                >
+                  Read Google Reviews
+                </a>
+                <a
+                  href="https://share.google/6225yZkQhNABIxLFE"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex justify-center rounded-md border border-slate-300 bg-white px-4 py-3 text-sm font-bold text-slate-950 transition hover:border-workshopOrange hover:text-workshopOrange"
+                >
+                  Write a Review
+                </a>
+              </div>
+            </article>
+
+            <div class="grid gap-4 md:grid-cols-3">
+              <article class="rounded-lg border border-blue-100 bg-white p-5 shadow-sm">
+                <div class="flex items-center justify-between gap-3">
+                  <div class="flex h-11 w-11 items-center justify-center rounded-md bg-blue-100 text-sm font-black text-workshopBlue">R</div>
+                  <p class="text-sm font-bold tracking-wide text-amber-500">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                </div>
+                <p class="mt-5 text-sm leading-7 text-slate-700">Quick diagnosis, clear estimate, and the bike was ready the same day.</p>
+                <p class="mt-5 text-sm font-black text-slate-950">Regular customer</p>
+                <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Service highlight</p>
+              </article>
+              <article class="rounded-lg border border-orange-100 bg-white p-5 shadow-sm">
+                <div class="flex items-center justify-between gap-3">
+                  <div class="flex h-11 w-11 items-center justify-center rounded-md bg-orange-100 text-sm font-black text-orange-800">S</div>
+                  <p class="text-sm font-bold tracking-wide text-amber-500">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                </div>
+                <p class="mt-5 text-sm leading-7 text-slate-700">Good support for scooter service, battery checks, and brake work.</p>
+                <p class="mt-5 text-sm font-black text-slate-950">Scooter owner</p>
+                <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Workshop highlight</p>
+              </article>
+              <article class="rounded-lg border border-teal-100 bg-white p-5 shadow-sm">
+                <div class="flex items-center justify-between gap-3">
+                  <div class="flex h-11 w-11 items-center justify-center rounded-md bg-teal-100 text-sm font-black text-workshopTeal">A</div>
+                  <p class="text-sm font-bold tracking-wide text-amber-500">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                </div>
+                <p class="mt-5 text-sm leading-7 text-slate-700">Friendly mechanics who explain the repair before starting the work.</p>
+                <p class="mt-5 text-sm font-black text-slate-950">Bike rider</p>
+                <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Repair highlight</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-workshopTeal py-16 sm:py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="rounded-lg border border-white/20 bg-white/95 p-6 shadow-sm">
+              <p class="text-3xl font-black text-workshopBlue">8000+</p>
+              <p class="mt-2 font-bold">Happy Customers</p>
+            </div>
+            <div class="rounded-lg border border-white/20 bg-white/95 p-6 shadow-sm">
+              <p class="text-3xl font-black text-workshopTeal">2W</p>
+              <p class="mt-2 font-bold">Motorcycle & Scooter Experts</p>
+            </div>
+            <div class="rounded-lg border border-white/20 bg-white/95 p-6 shadow-sm">
+              <p class="text-3xl font-black text-workshopOrange">100%</p>
+              <p class="mt-2 font-bold">Transparent Estimate</p>
+            </div>
+            <div class="rounded-lg border border-white/20 bg-white/95 p-6 shadow-sm">
+              <p class="text-3xl font-black text-workshopBlue">1 Day</p>
+              <p class="mt-2 font-bold">Standard Service Delivery</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="bg-[#fffaf4] py-16 sm:py-20">
+        <div class="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+          <div>
+            <p class="text-sm font-black uppercase tracking-wide text-workshopOrange">Contact Us</p>
+            <h2 class="mt-3 text-3xl font-black text-slate-950 sm:text-4xl">Visit Lakshmi Motors for quick support.</h2>
+            <div class="mt-8 space-y-4 text-slate-700">
+              <p><span class="font-black text-slate-950">Address:</span> Open exact location on Google Maps</p>
+              <p><span class="font-black text-slate-950">Phone:</span> +91 98765 43210</p>
+              <p><span class="font-black text-slate-950">Email:</span> service@lakshmimotors.example</p>
+              <a
+                href="https://share.google/6225yZkQhNABIxLFE"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex rounded-md bg-workshopBlue px-5 py-3 text-sm font-bold text-white transition hover:bg-blue-800"
+              >
+                Open Google Maps
+              </a>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-lg border border-orange-100 bg-slate-100 shadow-sm">
+            <div class="aspect-[4/3] min-h-72 w-full bg-white">
+              <iframe
+                title="Lakshmi Motors map location"
+                src="https://www.google.com/maps?q=https%3A%2F%2Fshare.google%2F6225yZkQhNABIxLFE&output=embed"
+                class="h-full w-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="flex flex-col justify-between gap-4 bg-white p-5 sm:flex-row sm:items-center">
+              <div>
+                <p class="text-xl font-black text-slate-950">Workshop Location</p>
+                <p class="mt-1 text-sm text-slate-600">Open the Google listing for exact directions and live location details.</p>
+              </div>
+              <a
+                href="https://share.google/6225yZkQhNABIxLFE"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex justify-center rounded-md bg-workshopOrange px-5 py-3 text-sm font-bold text-white transition hover:bg-orange-700"
+              >
+                Get Directions
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-slate-950 px-4 py-8 text-white sm:px-6 lg:px-8">
+      <div class="mx-auto flex max-w-7xl flex-col justify-between gap-5 sm:flex-row sm:items-center">
+        <div>
+          <p class="text-lg font-black">Lakshmi Motors</p>
+          <p class="mt-1 text-sm text-slate-400">Two Wheeler Workshop</p>
+        </div>
+        <p class="text-sm text-slate-400">&copy; 2026 Lakshmi Motors. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
